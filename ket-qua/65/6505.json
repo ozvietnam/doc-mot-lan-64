@@ -494,10 +494,10 @@
       "cap": 6,
       "ten": "Các loại mũ và các vật đội đầu khác, dệt kim hoặc móc, hoặc làm từ ren, nỉ hoặc vải dệt khác, ở dạng mảnh (trừ dạng dải), đã hoặc chưa lót hoặc trang trí; lưới bao tóc bằng vật liệu bất kỳ, đã hoặc chưa có lót hoặc trang trí",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "lyDo": "Xác định tự động bieu:650500 theo chuỗi điều kiện có định nghĩa dẫn nguồn trên đường đi (bieu:6505 -> bieu:650500) và đối chiếu anh em cùng cấp.",
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "lyDo": "Chưa tự chốt bieu:650500 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:2) về giao thoa trục giữa 6505.00.10 và 6505.00.20.",
+      "cauHoi": "Sản phẩm là lưới bao tóc mảnh dùng để giữ/bọc gọn tóc (6505.00.20) hay là mũ/vật đội đầu sử dụng cho mục đích tôn giáo (6505.00.10)?",
       "dieuKienIds": [
         "hs:bieu:6505:8201",
         "hs:bieu:6505:8202",
@@ -586,7 +586,7 @@
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:65050010 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:65050010:8201).",
+      "lyDo": "Chưa tự chốt bieu:65050010 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:1, dmh:6505:2); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:65050010:8201).",
       "cauHoi": "Hàng hóa có phải là mũ hoặc vật đội đầu sử dụng cho mục đích tôn giáo không? Khái niệm 'Mũ và các vật đội đầu sử dụng cho mục đích tôn giáo' tại dòng 6505.00.10 được xác định theo tiêu chí nào (chỉ mũ nghi lễ giáo hội như mũ giám mục, mũ giáo sĩ, mũ nữ tu sĩ hay gồm cả mũ đội thường nhật mang tính tín ngưỡng của giáo dân)?",
       "dieuKienIds": [
         "hs:bieu:6505:8201",
@@ -694,10 +694,10 @@
       "cap": 8,
       "ten": "- Lưới bao tóc",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "lyDo": "Xác định tự động bieu:65050020 theo chuỗi điều kiện có định nghĩa dẫn nguồn trên đường đi (bieu:6505 -> bieu:650500 -> bieu:65050020) và đối chiếu anh em cùng cấp.",
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "lyDo": "Chưa tự chốt bieu:65050020 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:2) về giao thoa trục giữa 6505.00.10 và 6505.00.20.",
+      "cauHoi": "Sản phẩm là lưới bao tóc mảnh dùng để giữ/bọc gọn tóc (6505.00.20) hay là mũ/vật đội đầu sử dụng cho mục đích tôn giáo (6505.00.10)?",
       "dieuKienIds": [
         "hs:bieu:6505:8201",
         "hs:bieu:6505:8202",
@@ -806,7 +806,7 @@
       "laLoaiKhac": true,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:65050090 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:65050010:8201).",
+      "lyDo": "Chưa tự chốt bieu:65050090 (DIEM_MO_HO): điểm mơ hồ (dmh:6505:1, dmh:6505:2); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:65050010:8201).",
       "cauHoi": "Hàng hóa có phải là mũ hoặc vật đội đầu sử dụng cho mục đích tôn giáo không? Khái niệm 'Mũ và các vật đội đầu sử dụng cho mục đích tôn giáo' tại dòng 6505.00.10 được xác định theo tiêu chí nào (chỉ mũ nghi lễ giáo hội như mũ giám mục, mũ giáo sĩ, mũ nữ tu sĩ hay gồm cả mũ đội thường nhật mang tính tín ngưỡng của giáo dân)?",
       "dieuKienIds": [
         "hs:bieu:6505:8201",
@@ -937,6 +937,32 @@
           "idCau": "nhom:6505:ct:11#1",
           "trich": "(6) Các loại mũ và các vật đội đầu khác được làm bằng vải dệt thoi, vải ren, vải lưới, vv., như là các loại mũ của người đầu bếp, vật đội đầu của nữ tu sĩ, mũ của y tá hoặc mũ của nữ hầu bàn, có những đặc tính rõ ràng của mũ và các đội đầu.",
           "vanTay": "8be92f07e649d5145369c54853788152b3a580f6ff629b110b5100ff4047eb05"
+        }
+      ]
+    },
+    {
+      "id": "dmh:6505:2",
+      "nut": "bieu:650500",
+      "cauHoi": "Trong nhóm 65.05, dòng 6505.00.10 (\"- Mũ và các vật đội đầu sử dụng cho mục đích tôn giáo\") chia theo mục đích sử dụng, còn dòng 6505.00.20 (\"- Lưới bao tóc\") chia theo chủng loại mặt hàng. Nếu một chiếc lưới bao tóc được thiết kế và sử dụng cho mục đích tôn giáo thì phân loại vào 6505.00.10 hay 6505.00.20?",
+      "cachHieu": [
+        "Phân loại vào 6505.00.20 (\"- Lưới bao tóc\") vì lời văn nhóm 65.05 tách riêng hai cụm \"Mũ và các vật đội đầu...\" và \"...; lưới bao tóc bằng mọi vật liệu\", nên dòng 6505.00.10 (\"Mũ và các vật đội đầu sử dụng cho mục đích tôn giáo\") chỉ áp dụng cho mũ và vật đội đầu còn mọi lưới bao tóc đều thuộc 6505.00.20.",
+        "Có sự giao thoa giữa hai trục (mục đích tôn giáo tại 6505.00.10 và dạng lưới bao tóc tại 6505.00.20) khi lưới bao tóc được coi là một dạng vật đội đầu phục vụ nghi lễ/quy định tôn giáo, cần phân định theo Quy tắc 6 và Quy tắc 3(a)/3(c)."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:6505#1",
+          "trich": "Các loại mũ và các vật đội đầu khác, dệt kim hoặc móc, hoặc làm từ ren, nỉ hoặc vải dệt khác, ở dạng mảnh (trừ dạng dải), đã hoặc chưa lót hoặc trang trí; lưới bao tóc bằng vật liệu bất kỳ, đã hoặc chưa có lót hoặc trang trí",
+          "vanTay": "0eb8d2936f4e4d56a562be7e421ecc9f037ea16bfb75cc2e54ddcb38e9c622e4"
+        },
+        {
+          "idCau": "bieu:65050010#1",
+          "trich": "- Mũ và các vật đội đầu sử dụng cho mục đích tôn giáo",
+          "vanTay": "8ee77b194e4734b7d515f9c4a808ea9e963c7da60f8e4b87822be91b0c690a64"
+        },
+        {
+          "idCau": "bieu:65050020#1",
+          "trich": "- Lưới bao tóc",
+          "vanTay": "c3797cbef649f15b4c3802bcdfb01798ebb2d298b16a3edb386890bffe731a6a"
         }
       ]
     }

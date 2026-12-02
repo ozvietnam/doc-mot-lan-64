@@ -336,9 +336,9 @@
       "cap": 6,
       "ten": "Tóc người, đã được chải, chuốt, tẩy hoặc xử lý bằng cách khác; lông cừu hoặc lông động vật khác hoặc các loại vật liệu dệt khác, được chế biến để dùng làm tóc giả hoặc sản phẩm tương tự",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDo": "Đủ điều kiện pháp lý trực tiếp để chốt bieu:670300 theo toàn bộ cây điều kiện từ nhóm bieu:6703 đến bieu:670300.",
-      "cauHoi": "Hàng hóa có thuộc phân nhóm 6703.00 (tóc người đã chải/xử lý; lông cừu, lông động vật hoặc vật liệu dệt đã chế biến làm tóc giả hoặc tương tự) không?",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDo": "Chưa tự chốt bieu:670300 (DIEM_MO_HO): điểm mơ hồ (dmh:6703:1).",
+      "cauHoi": "Dải tóc/lông động vật/sợi dệt đã tết hoặc quấn dây là bán thành phẩm nguyên liệu dùng chế tạo tóc giả/tóc búp bê (67.03) hay đã hoàn thiện để đeo trực tiếp (67.04)?",
       "dieuKienIds": [
         "hs:bieu:6703:8201",
         "hs:bieu:6703:8202",
@@ -409,7 +409,8 @@
           "trich": "Lông cừu, lông động vật khác hoặc những loại sợi dệt khác dưới dạng cuộn dây thô hoặc dùng để kéo sợi, được phân loại vào Phần XI.",
           "vanTay": "b79e56af41c118926a7914644347dbd695d8f340d75a86ed439a629df73ef71e"
         }
-      ]
+      ],
+      "lyDoChuaChot": "DIEM_MO_HO"
     }
   ],
   "ma8": [
@@ -419,9 +420,9 @@
       "cap": 8,
       "ten": "Tóc người, đã được chải, chuốt, tẩy hoặc xử lý bằng cách khác; lông cừu hoặc lông động vật khác hoặc các loại vật liệu dệt khác, được chế biến để dùng làm tóc giả hoặc sản phẩm tương tự",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDo": "Đủ điều kiện pháp lý trực tiếp để chốt bieu:67030000 theo toàn bộ cây điều kiện từ nhóm bieu:6703 đến bieu:67030000.",
-      "cauHoi": "Hàng hóa có thuộc dòng 6703.00.00 (tóc người đã chải/xử lý; lông cừu, lông động vật hoặc vật liệu dệt đã chế biến làm tóc giả hoặc tương tự) không?",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDo": "Chưa tự chốt bieu:67030000 (DIEM_MO_HO): điểm mơ hồ (dmh:6703:1).",
+      "cauHoi": "Dải tóc/lông động vật/sợi dệt đã tết hoặc quấn dây là bán thành phẩm nguyên liệu dùng chế tạo tóc giả/tóc búp bê (67.03) hay đã hoàn thiện để đeo trực tiếp (67.04)?",
       "dieuKienIds": [
         "hs:bieu:6703:8201",
         "hs:bieu:6703:8202",
@@ -498,8 +499,46 @@
           "trich": "Tóc người, đã được chải, chuốt, tẩy hoặc xử lý bằng cách khác; lông cừu hoặc lông động vật khác hoặc các loại vật liệu dệt khác, được chế biến để dùng làm tóc giả hoặc sản phẩm tương tự",
           "vanTay": "e2cc745a77f61116482a3aad42c9699d869b8f4386a2240d4584c7bdd5e6cfd0"
         }
-      ]
+      ],
+      "lyDoChuaChot": "DIEM_MO_HO"
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "dmh:6703:1",
+      "nut": "bieu:6703",
+      "cauHoi": "Các dải sợi dệt hoặc lông động vật đã được quấn quanh dây mảnh mang dáng vẻ của một bím tóc (\"tóc bồng\") hoặc được tết lại mang hình dáng của mái tóc ngang trán có chiều dài xác định thuộc nhóm 67.03 (nguyên liệu đã chế biến để dùng làm tóc giả) hay thuộc nhóm 67.04 (tóc độn, bím tóc, lọn tóc hoàn chỉnh)?",
+      "cachHieu": [
+        "Thuộc nhóm 67.03 (6703.00.00) nếu vẫn ở dạng bán thành phẩm (\"tóc bồng\" quấn quanh hai dây mảnh song song hoặc \"dải được tết lại\" từ sợi dệt nhân tạo như mô tả tại nhom:6703:ct:5#1, nhom:6703:ct:5#2, nhom:6703:ct:7#1, nhom:6703:ct:7#2) cần phải qua gia công, cắt, khâu hoặc lắp kẹp thêm để làm thành tóc giả, tóc độn hoặc tóc búp bê.",
+        "Thuộc nhóm 67.04 nếu sản phẩm đã được hoàn thiện sẵn sàng để người dùng đội, cài hoặc kẹp trực tiếp lên tóc như tóc độn (switches), bím tóc giả hoặc mái tóc giả hoàn chỉnh mà không cần gia công chế tạo thêm."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:6703#1",
+          "trich": "Tóc người, đã được chải, chuốt, tẩy hoặc xử lý bằng cách khác; lông cừu hoặc lông động vật khác hoặc các loại vật liệu dệt khác, được chế biến để dùng làm tóc giả hoặc sản phẩm tương tự",
+          "vanTay": "e2cc745a77f61116482a3aad42c9699d869b8f4386a2240d4584c7bdd5e6cfd0"
+        },
+        {
+          "idCau": "nhom:6703:ct:5#1",
+          "trich": "(1) Các mặt hàng gồm 1 miếng nhỏ, thông thường bằng lông cừu hoặc lông động vật, được quấn xung quanh hai dây mảnh song song và được mang dáng vẻ của một bím tóc. ",
+          "vanTay": "2ba0794d81e2f17495434f8138806e8a2b388c61c27d21f01967fd9f59f964aa"
+        },
+        {
+          "idCau": "nhom:6703:ct:5#2",
+          "trich": "Những sản phẩm được gọi là “tóc bồng” thường dài và trọng lượng khoảng 1kg.",
+          "vanTay": "f832d8a96ab9a593c150051ba2ffdd9c7e77520e17d1e0f31e31571d67252c6d"
+        },
+        {
+          "idCau": "nhom:6703:ct:7#1",
+          "trich": "(3) Các “dải được tết lại” được làm từ những sợi dệt nhân tạo đã được nhuộm số lượng lớn, được gập làm đôi để tạo thành các búi rồi tết liên kết lại với nhau ở các đầu gập bằng một dải tết bằng sợi dệt có chiều rộng khoảng 2mm. ",
+          "vanTay": "035c0abe8e85524e952e3208da47089fe617fe309c37ccf5b3939a8e6ccac83f"
+        },
+        {
+          "idCau": "nhom:6703:ct:7#2",
+          "trich": "Các “dải tết” này mang hình dáng của mái tóc ngang trán có chiều dài xác định.",
+          "vanTay": "cd1572b99c82ca8c05f151694314437c729f37698b05bdea6578a0412adbd178"
+        }
+      ]
+    }
+  ]
 }

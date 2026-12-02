@@ -5449,6 +5449,32 @@
           "vanTay": "b62fb5a110e1c772218eea128ae2e6f3162857fbb76446fe6e48ce4ba138943b"
         }
       ]
+    },
+    {
+      "id": "dmh:6403:3",
+      "nut": "bieu:640340",
+      "cauHoi": "Giày, dép có mũ bằng da thuộc, đế ngoài bằng da thuộc và đồng thời có gắn mũi kim loại bảo vệ (và không thuộc 6403.1 hay 6403.20) được phân loại vào 6403.40.00 (\"- Giày, dép khác, có mũi gắn kim loại bảo vệ\") hay vào phân nhóm 6403.5 (\"- Giày, dép khác có đế ngoài bằng da thuộc:\")?",
+      "cachHieu": [
+        "Phân loại vào 6403.40.00 vì 6403.40 đứng trước và định danh theo đặc tính kết cấu \"có mũi gắn kim loại bảo vệ\" cho mọi chất liệu đế ngoài trong phạm vi nhóm 64.03, còn \"Giày, dép khác có đế ngoài bằng da thuộc\" tại 6403.5 là phần còn lại sau khi đã trừ 6403.1, 6403.20 và 6403.40.",
+        "Xét giao thoa hai trục độc lập ở cùng cấp 1 gạch dưới 64.03 (trục kết cấu mũi kim loại bảo vệ tại 6403.40 và trục chất liệu đế ngoài bằng da thuộc tại 6403.5) theo Quy tắc 6 và Quy tắc 3(a)/3(c)."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:6403#1",
+          "trich": "Giày, dép có đế ngoài bằng cao su, plastic, da thuộc hoặc da tổng hợp và mũ giày bằng da thuộc",
+          "vanTay": "8e709f3d287638fd2efd76128d109b73563f2e80f399c2b1360f1ee6de840d63"
+        },
+        {
+          "idCau": "bieu:640340#1",
+          "trich": "- Giày, dép khác, có mũi gắn kim loại bảo vệ",
+          "vanTay": "2253693addff0c61fde8ca19beef49b262fa0b5a79ba7b2046bd48d7a9212465"
+        },
+        {
+          "idCau": "bieu:64035#1",
+          "trich": "- Giày, dép khác có đế ngoài bằng da thuộc:",
+          "vanTay": "b62fb5a110e1c772218eea128ae2e6f3162857fbb76446fe6e48ce4ba138943b"
+        }
+      ]
     }
   ]
 }

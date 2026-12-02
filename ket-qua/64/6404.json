@@ -556,7 +556,7 @@
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:640411 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201).",
+      "lyDo": "Chưa tự chốt bieu:640411 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1, dmh:6404:3); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201).",
       "cauHoi": "Hàng hóa có phải là giày, dép thể thao (theo Chú giải phân nhóm 1), giày tennis, giày bóng rổ, giày thể dục, giày luyện tập hoặc các loại tương tự không? Chú giải phân nhóm 1 Chương 64 chỉ định nghĩa 'giày, dép thể thao', không định nghĩa 'giày tennis, giày bóng rổ, giày thể dục, giày luyện tập và các loại tương tự' tại phân nhóm 6404.11: tiêu chí kỹ thuật nào phân định giày sneaker/thời trang mũ dệt đế cao su (6404.19) với giày thể dục/luyện tập và các loại tương tự (6404.11)?",
       "dieuKienIds": [
         "hs:bieu:6404:8201",
@@ -845,7 +845,7 @@
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:64041110 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201).",
+      "lyDo": "Chưa tự chốt bieu:64041110 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1, dmh:6404:3); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201).",
       "cauHoi": "Hàng hóa có phải là giày, dép thể thao (theo Chú giải phân nhóm 1), giày tennis, giày bóng rổ, giày thể dục, giày luyện tập hoặc các loại tương tự không? Chú giải phân nhóm 1 Chương 64 chỉ định nghĩa 'giày, dép thể thao', không định nghĩa 'giày tennis, giày bóng rổ, giày thể dục, giày luyện tập và các loại tương tự' tại phân nhóm 6404.11: tiêu chí kỹ thuật nào phân định giày sneaker/thời trang mũ dệt đế cao su (6404.19) với giày thể dục/luyện tập và các loại tương tự (6404.11)?",
       "dieuKienIds": [
         "hs:bieu:6404:8201",
@@ -964,7 +964,7 @@
       "laLoaiKhac": false,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:64041120 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201, hs:bieu:64041120:8201).",
+      "lyDo": "Chưa tự chốt bieu:64041120 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1, dmh:6404:3); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201, hs:bieu:64041120:8201).",
       "cauHoi": "Hàng hóa có phải là giày, dép thể thao (theo Chú giải phân nhóm 1), giày tennis, giày bóng rổ, giày thể dục, giày luyện tập hoặc các loại tương tự không? Chú giải phân nhóm 1 Chương 64 chỉ định nghĩa 'giày, dép thể thao', không định nghĩa 'giày tennis, giày bóng rổ, giày thể dục, giày luyện tập và các loại tương tự' tại phân nhóm 6404.11: tiêu chí kỹ thuật nào phân định giày sneaker/thời trang mũ dệt đế cao su (6404.19) với giày thể dục/luyện tập và các loại tương tự (6404.11)? Giày, dép có phải loại dùng trong đấu vật, cử tạ hoặc thể dục thể hình không?",
       "dieuKienIds": [
         "hs:bieu:6404:8201",
@@ -1083,7 +1083,7 @@
       "laLoaiKhac": true,
       "ketQua": "CHƯA ĐỦ DỮ KIỆN",
       "lyDoChuaChot": "DIEM_MO_HO",
-      "lyDo": "Chưa tự chốt bieu:64041190 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201, hs:bieu:64041120:8201).",
+      "lyDo": "Chưa tự chốt bieu:64041190 (DIEM_MO_HO): điểm mơ hồ (dmh:6404:1, dmh:6404:3); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:640411:8201, hs:bieu:64041120:8201).",
       "cauHoi": "Hàng hóa có phải là giày, dép thể thao (theo Chú giải phân nhóm 1), giày tennis, giày bóng rổ, giày thể dục, giày luyện tập hoặc các loại tương tự không? Chú giải phân nhóm 1 Chương 64 chỉ định nghĩa 'giày, dép thể thao', không định nghĩa 'giày tennis, giày bóng rổ, giày thể dục, giày luyện tập và các loại tương tự' tại phân nhóm 6404.11: tiêu chí kỹ thuật nào phân định giày sneaker/thời trang mũ dệt đế cao su (6404.19) với giày thể dục/luyện tập và các loại tương tự (6404.11)? Giày, dép có phải loại dùng trong đấu vật, cử tạ hoặc thể dục thể hình không?",
       "dieuKienIds": [
         "hs:bieu:6404:8201",
@@ -1557,6 +1557,42 @@
           "idCau": "bieu:640419#1",
           "trich": "- - Loại khác:",
           "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "id": "dmh:6404:3",
+      "nut": "bieu:640411",
+      "cauHoi": "Dưới phân nhóm 6404.11, một đôi giày dùng cho môn đấu vật, cử tạ hoặc thể dục thể hình vừa thuộc lời văn của 6404.11.20 (\"- - - Giày dùng cho môn đấu vật, cử tạ hoặc thể dục thể hình\") vừa đáp ứng định nghĩa \"giày, dép thể thao\" của Chú giải phân nhóm 1 Chương 64 tại 6404.11.10 (\"- - - Giày, dép thể thao\") thì phân loại vào 6404.11.10 hay 6404.11.20?",
+      "cachHieu": [
+        "Phân loại vào 6404.11.20 theo Quy tắc 6 và Quy tắc 3(a) vì mô tả \"Giày dùng cho môn đấu vật, cử tạ hoặc thể dục thể hình\" định danh cụ thể môn thể thao chuyên biệt hơn nhóm \"Giày, dép thể thao\" nói chung tại 6404.11.10.",
+        "Phân loại vào 6404.11.10 nếu giày có hoặc có phần chờ để gắn đinh nhọn, chốt ngạnh, vấu, kẹp, thanh chắn theo Chú giải phân nhóm 1(a), còn 6404.11.20 chỉ áp dụng cho giày đấu vật, cử tạ, thể dục thể hình có đế không gắn các chi tiết của Chú giải phân nhóm 1(a)."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:64:cgpn:1#1",
+          "trich": "1. Theo mục đích của các phân nhóm 6402.12, 6402.19, 6403.12, 6403.19 và 6404.11, khái niệm “giày, dép thể thao” chỉ áp dụng với:",
+          "vanTay": "1c17bc3c5a614db5d206dd0ccd5a20f1d25aa1bc2a9e56afbadba816fa21d22b"
+        },
+        {
+          "idCau": "chuong:64:cgpn:1:a#1",
+          "trich": "(a) Giày, dép được thiết kế cho hoạt động thể thao và đã có, hoặc chuẩn bị sẵn để gắn, đóng đinh, bịt đầu, ghim kẹp, chốt hoặc loại tương tự;.",
+          "vanTay": "5dc5db0f1fe11810d6afe5f599d792ec94e85c034aaabb1f70a4f0ff1d15139b"
+        },
+        {
+          "idCau": "bieu:640411#1",
+          "trich": "- - Giày, dép thể thao, giày tennis, giày bóng rổ, giày thể dục, giày luyện tập và các loại tương tự:",
+          "vanTay": "4ebf92c6d6047de3dc3e73f8dc5dcc6e57df43bc28d535c6fd984f7ea1f42054"
+        },
+        {
+          "idCau": "bieu:64041110#1",
+          "trich": "- - - Giày, dép có gắn đinh, gắn miếng đế chân hoặc các loại tương tự",
+          "vanTay": "536e5c60b1b1a6c505046c22ad172b089445f45e8f78ede97923a149aa8df5b7"
+        },
+        {
+          "idCau": "bieu:64041120#1",
+          "trich": "- - - Giày, dép dùng trong đấu vật, cử tạ hoặc thể dục thể hình",
+          "vanTay": "66e8171e843c00435ec24ef21a4cc6934f290d4a553fb21e61d44a2347f4c2c0"
         }
       ]
     }

@@ -470,10 +470,8 @@
       "ve": 1,
       "phu": false,
       "kieu": "CO_KHONG",
-      "mo": "MO_TA_HUONG_DAN",
-      "moNguon": "nhom:6603:ct:5#1",
-      "moNguonVanTay": "780eff89ebff6f8e672956cd68e990264b75e1b38e24dcdc09af9b04f2edaaf3",
-      "cauHoi": "Sản phẩm có phải là khung ô (đã lắp ráp hoặc gồm gọng và khung căng), kể cả khung có gắn liền với cán (thân gậy) không?",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có phải là khung ô, kể cả khung có gắn với cán (thân gậy) không?",
       "trich": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
       "nguon": "bieu:660320#1",
       "vanTay": "3ab93892c46eb653654fd709e4d3a1bb2ff6a79bfa34927a52f54bc4a4ca76f4"
@@ -485,9 +483,7 @@
       "ve": 1,
       "phu": false,
       "kieu": "CO_KHONG",
-      "mo": "MO_TA_HUONG_DAN",
-      "moNguon": "nhom:6603:ct:5#1",
-      "moNguonVanTay": "780eff89ebff6f8e672956cd68e990264b75e1b38e24dcdc09af9b04f2edaaf3",
+      "mo": "NGHIA_THUONG",
       "cauHoi": "Sản phẩm có phải là khung ô, kể cả khung có gắn với cán (thân gậy) không?",
       "trich": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
       "nguon": "bieu:66032000#1",
@@ -544,9 +540,9 @@
       "cap": 6,
       "ten": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDo": "Đủ điều kiện pháp lý trực tiếp để chốt bieu:660320 theo toàn bộ cây điều kiện từ nhóm bieu:6603 đến bieu:660320.",
-      "cauHoi": "Sản phẩm có phải là khung ô (đã lắp ráp hoặc gồm gọng và khung căng), kể cả khung có gắn liền với cán (thân gậy) không?",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDo": "Chưa tự chốt bieu:660320 (DIEM_MO_HO): điểm mơ hồ (dmh:6603:2); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:660320:8201).",
+      "cauHoi": "Sản phẩm có phải là khung ô, kể cả khung có gắn với cán (thân gậy) không? Hàng hóa là khung ô hoàn chỉnh/đồng bộ hay chỉ là nan gọng và thanh căng rời?",
       "dieuKienIds": [
         "hs:bieu:6603:8201",
         "hs:bieu:6603:8202",
@@ -605,7 +601,8 @@
           "trich": "(b) Các loại ống bằng sắt hoặc bằng thép, các thanh bằng sắt hoặc thép để làm gọng, khung căng, được cắt đơn giản với độ dài xác định (Chương 72 hoặc Chương 73).",
           "vanTay": "ce45c378a08fd361164cf8db633067f54c4efc6b9d11f948cec0a96050e83e9b"
         }
-      ]
+      ],
+      "lyDoChuaChot": "DIEM_MO_HO"
     },
     {
       "ma": "bieu:660390",
@@ -689,9 +686,9 @@
       "cap": 8,
       "ten": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDo": "Đủ điều kiện pháp lý trực tiếp để chốt bieu:66032000 theo toàn bộ cây điều kiện từ nhóm bieu:6603 đến bieu:66032000.",
-      "cauHoi": "Sản phẩm có phải là khung ô, kể cả khung có gắn với cán (thân gậy) không?",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDo": "Chưa tự chốt bieu:66032000 (DIEM_MO_HO): điểm mơ hồ (dmh:6603:2); điều kiện nghĩa thông thường/chưa đóng (hs:bieu:660320:8201, hs:bieu:66032000:8201).",
+      "cauHoi": "Sản phẩm có phải là khung ô, kể cả khung có gắn với cán (thân gậy) không? Hàng hóa là khung ô hoàn chỉnh/đồng bộ hay chỉ là nan gọng và thanh căng rời?",
       "dieuKienIds": [
         "hs:bieu:6603:8201",
         "hs:bieu:6603:8202",
@@ -750,7 +747,8 @@
           "trich": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
           "vanTay": "3ab93892c46eb653654fd709e4d3a1bb2ff6a79bfa34927a52f54bc4a4ca76f4"
         }
-      ]
+      ],
+      "lyDoChuaChot": "DIEM_MO_HO"
     },
     {
       "ma": "bieu:66039010",
@@ -937,6 +935,37 @@
           "idCau": "nhom:6603:ct:4#1",
           "trich": "(1) Các loại tay cầm (kể cả các loại phôi hình dạng của tay cầm chưa hoàn thiện) và tay nắm của ô, dù, ba toong, gậy chống, roi da, v.v....",
           "vanTay": "f6ae51d0699de1b421fcd7e07967e010421c91dccf9ac287e8134aa20ca7dc24"
+        }
+      ]
+    },
+    {
+      "id": "dmh:6603:2",
+      "nut": "bieu:660320",
+      "cauHoi": "Các nan gọng ô và thanh căng (ribs and stretchers) nhập khẩu rời, chưa lắp ráp thành khung ô, được phân loại vào 6603.20.00 (\"- Khung ô, kể cả khung có gắn với cán (thân gậy)\") hay vào 6603.90.10 (\"- - Cho hàng hóa thuộc nhóm 66.01\" dưới 6603.90 \"- Loại khác:\")?",
+      "cachHieu": [
+        "Phân loại vào 6603.90.10 vì lời văn phân nhóm 6603.20 chỉ ghi \"- Khung ô, kể cả khung có gắn với cán (thân gậy)\" (umbrella frames, hoặc bộ gọng và thanh căng đồng bộ tạo thành khung ô theo Quy tắc 2(a)), còn các nan gọng rời và thanh căng rời đơn lẻ là bộ phận của khung ô nên thuộc 6603.90 (\"- Loại khác:\") -> 6603.90.10 (\"- - Cho hàng hóa thuộc nhóm 66.01\").",
+        "Phân loại vào 6603.20.00 bằng cách viện dẫn mục (2) của Chú giải chi tiết nhóm 66.03 (nhom:6603:ct:5#1: \"(2) Các loại khung, kể cả các loại khung có gắn liền với cán, gọng và khung căng\") để gom cả gọng và khung căng rời vào 6603.20."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:660320#1",
+          "trich": "- Khung ô, kể cả khung có gắn với cán (thân gậy)",
+          "vanTay": "3ab93892c46eb653654fd709e4d3a1bb2ff6a79bfa34927a52f54bc4a4ca76f4"
+        },
+        {
+          "idCau": "bieu:660390#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        },
+        {
+          "idCau": "bieu:66039010#1",
+          "trich": "- - Cho hàng hóa thuộc nhóm 66.01",
+          "vanTay": "00ed5c6de2faa106853e8511a9d88a49da0b315f89b9c08afefe4ae6cd2dbcda"
+        },
+        {
+          "idCau": "nhom:6603:ct:5#1",
+          "trich": "(2) Các loại khung, kể cả các loại khung có gắn liền với cán, gọng và khung căng.",
+          "vanTay": "780eff89ebff6f8e672956cd68e990264b75e1b38e24dcdc09af9b04f2edaaf3"
         }
       ]
     }
